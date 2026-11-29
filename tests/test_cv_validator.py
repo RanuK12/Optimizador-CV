@@ -159,3 +159,51 @@ def test_validate_config_file_empty(tmp_path):
     path = tmp_path / "config.yaml"
     path.write_text("", encoding="utf-8")
     assert validate_config_file(str(path)) is False
+
+
+def test_validate_config_file_json_malformed(tmp_path):
+    path = tmp_path / "config.json"
+    path.write_text("{name: Emilio,", encoding="utf-8")
+    assert validate_config_file(str(path)) is False
+
+
+def test_validate_config_file_yaml_malformed(tmp_path):
+    path = tmp_path / "config.yaml"
+    path.write_text("name: Emilio\n  bad indent: true", encoding="utf-8")
+    assert validate_config_file(str(path)) is False
+
+
+def test_experience_item_empty_required_fields():
+    config = dict(
+        VALID_CONFIG,
+        experience=[{"company": "", "title": "", "dates": "", "description": ""}],
+    )
+    errors = validate_config(config)
+    assert any("must be a non-empty string" in e for e in errors)
+
+
+def test_experience_item_none_required_field():
+    config = dict(VALID_CONFIG, experience=[{"company": "Acme", "title": None}])
+    errors = validate_config(config)
+    assert any("must be a non-empty string" in e for e in errors)
+
+
+def test_experience_item_not_a_dict():
+    config = dict(VALID_CONFIG, experience=["not-a-dict"])
+    errors = validate_config(config)
+    assert any("must be an object" in e for e in errors)
+
+
+def test_education_item_empty_required_fields():
+    config = dict(
+        VALID_CONFIG,
+        education=[{"degree": "", "institution": "", "dates": ""}],
+    )
+    errors = validate_config(config)
+    assert any("must be a non-empty string" in e for e in errors)
+
+
+def test_skills_with_non_string_elements():
+    config = dict(VALID_CONFIG, skills=["Python", 42, None])
+    errors = validate_config(config)
+    assert any("must be a non-empty string" in e for e in errors)
