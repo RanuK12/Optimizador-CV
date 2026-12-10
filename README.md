@@ -70,8 +70,9 @@ python demo.py
 - `cv_validator.py`: Validación detallada de la estructura del CV
 - `demo.py`: Demostración completa con ejemplo
 - `requirements.txt`: Dependencias del proyecto
-- `example_config.yaml`: Configuración de ejemplo en formato YAML
-- `example_config.json`: Configuración de ejemplo en formato JSON
+- `example_config.yaml`: Configuración de ejemplo en formato YAML (lista para usar)
+- `example_config.json`: Configuración de ejemplo en formato JSON (lista para usar)
+- `cv_ejemplo.pdf`: PDF de muestra generado a partir del ejemplo (ver cómo se ve el resultado)
 
 ## Formatos Soportados
 
