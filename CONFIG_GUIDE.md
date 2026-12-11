@@ -9,15 +9,15 @@ Este proyecto ahora soporta configuraciones en formato JSON y YAML, permitiendo 
 - **YAML**: Formato más legible y humano
 
 ### 2. Archivos de Ejemplo
-- `example_config.json`: Plantilla en formato JSON
-- `example_config.yaml`: Plantilla en formato YAML
+- `cv_config.json`: Plantilla en formato JSON
+- `datos_ejemplo.yaml`: Plantilla en formato YAML
 
 ## 🚀 Cómo Usar
 
 ### Opción 1: Usar el archivo de ejemplo
 ```bash
 # Copiar el archivo de ejemplo
-cp example_config.yaml my_cv.yaml
+cp datos_ejemplo.yaml my_cv.yaml
 
 # Editar con tus datos
 # ...
