@@ -1,0 +1,29 @@
+{
+  "nombre": "Carlos Ruiz Méndez",
+  "experiencia": [
+    {
+      "rol": "Machine Learning Engineer",
+      "empresa": "DataCorp",
+      "periodo": "2021 - Presente",
+      "descripcion": "Modelos predictivos con Python y scikit-learn. Pipelines de datos con Airflow. Despliegue en AWS."
+    },
+    {
+      "rol": "Data Analyst",
+      "empresa": "StatsInc",
+      "periodo": "2018 - 2021",
+      "descripcion": "Análisis exploratorio con SQL y Python. Visualización con Tableau y Power BI."
+    }
+  ],
+  "habilidades": [
+    "Python",
+    "Machine Learning",
+    "scikit-learn",
+    "SQL",
+    "AWS",
+    "Airflow",
+    "Tableau",
+    "Pandas"
+  ],
+  "años_experiencia": 6,
+  "nivel": "senior"
+}

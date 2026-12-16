@@ -1,0 +1,28 @@
+{
+  "nombre": "Sofía Martín",
+  "experiencia": [
+    {
+      "rol": "Product Designer",
+      "empresa": "StartupX",
+      "periodo": "2023 - Presente",
+      "descripcion": "Diseño de interfaces móviles y web. Prototipado en Figma. Investigación de usuarios."
+    },
+    {
+      "rol": "Junior UX Designer",
+      "empresa": "DiseñoDigital",
+      "periodo": "2021 - 2023",
+      "descripcion": "Wireframes y mockups. Test de usabilidad. Diseño de sistemas de componentes."
+    }
+  ],
+  "habilidades": [
+    "Figma",
+    "UX Research",
+    "UI Design",
+    "Prototipado",
+    "Adobe XD",
+    "User Testing",
+    "Design Systems"
+  ],
+  "años_experiencia": 3,
+  "nivel": "mid"
+}

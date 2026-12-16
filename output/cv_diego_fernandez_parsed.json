@@ -1,0 +1,29 @@
+{
+  "nombre": "Diego Fernández",
+  "experiencia": [
+    {
+      "rol": "DevOps Engineer",
+      "empresa": "CloudOps",
+      "periodo": "2020 - Presente",
+      "descripcion": "Infraestructura como código con Terraform. CI/CD con GitHub Actions. Kubernetes y Docker."
+    },
+    {
+      "rol": "SysAdmin Junior",
+      "empresa": "HostingPro",
+      "periodo": "2018 - 2020",
+      "descripcion": "Administración de servidores Linux. Monitoreo con Prometheus y Grafana. Backups."
+    }
+  ],
+  "habilidades": [
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "AWS",
+    "GitHub Actions",
+    "Linux",
+    "CI/CD",
+    "Prometheus"
+  ],
+  "años_experiencia": 5,
+  "nivel": "senior"
+}

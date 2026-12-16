@@ -1,0 +1,28 @@
+{
+  "nombre": "Ana García López",
+  "experiencia": [
+    {
+      "rol": "Senior Frontend Developer",
+      "empresa": "TechSolutions SRL",
+      "periodo": "2022 - Presente",
+      "descripcion": "Desarrollo de interfaces con React y TypeScript. Integración de APIs REST. Trabajo en equipo distribuido."
+    },
+    {
+      "rol": "Junior Web Developer",
+      "empresa": "WebAgency",
+      "periodo": "2020 - 2022",
+      "descripcion": "Maquetado HTML/CSS. Mantenimiento de sitios WordPress. Soporte a clientes."
+    }
+  ],
+  "habilidades": [
+    "JavaScript",
+    "React",
+    "TypeScript",
+    "Node.js",
+    "HTML/CSS",
+    "Git",
+    "APIs REST"
+  ],
+  "años_experiencia": 4,
+  "nivel": "senior"
+}
