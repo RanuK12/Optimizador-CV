@@ -1,0 +1,28 @@
+{
+  "nombre": "Lucía Romero",
+  "experiencia": [
+    {
+      "rol": "SEO Specialist",
+      "empresa": "MarketingPlus",
+      "periodo": "2022 - Presente",
+      "descripcion": "Optimización SEO on-page y off-page. Análisis de palabras clave. Google Analytics."
+    },
+    {
+      "rol": "Community Manager",
+      "empresa": "AgenciaRed",
+      "periodo": "2020 - 2022",
+      "descripcion": "Gestión de redes sociales. Creación de contenido. Campañas publicitarias en Meta Ads."
+    }
+  ],
+  "habilidades": [
+    "SEO",
+    "Google Analytics",
+    "Meta Ads",
+    "Content Strategy",
+    "Social Media",
+    "SEM",
+    "WordPress"
+  ],
+  "años_experiencia": 4,
+  "nivel": "mid"
+}
